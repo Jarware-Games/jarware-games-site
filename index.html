@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jarware Games</title>
+  <meta name="description" content="Jarware Games is an independent game studio. Play GoBlaster on Steam and follow Lost Causeway, coming soon.">
+  <meta property="og:title" content="Jarware Games">
+  <meta property="og:description" content="Independent games by Jarware Games: GoBlaster on Steam and Lost Causeway, in development.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Jarware Games home">
+        <img src="favicon.svg" alt="" width="28" height="28">
+        <span>Jarware Games</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#games">Games</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/Jarware-Games" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Jarware Games</h1>
+        <p class="lede">An independent game studio making small, replayable games.</p>
+      </div>
+    </section>
+
+    <section id="games" class="wrap section">
+      <h2>Games</h2>
+      <div class="games">
+        <article class="game">
+          <a class="game-art" href="https://store.steampowered.com/app/1638930/GoBlaster/" target="_blank" rel="noopener">
+            <img src="https://shared.steamstatic.com/store_item_assets/steam/apps/1638930/header.jpg"
+                 alt="GoBlaster key art" width="460" height="215" loading="lazy">
+          </a>
+          <div class="game-body">
+            <p class="status status-live">Out now on Steam &middot; Free to play</p>
+            <h3>GoBlaster</h3>
+            <p>A small bullet-hell score-chaser where you can always beat your personal best.
+               Survive waves of space pirates, grab power-ups, beat the level 20 boss, and unlock new ships.</p>
+            <a class="button" href="https://store.steampowered.com/app/1638930/GoBlaster/" target="_blank" rel="noopener">View on Steam</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <a class="game-art game-art-placeholder" href="https://lostcauseway.com" target="_blank" rel="noopener">
+            <span>Lost Causeway</span>
+          </a>
+          <div class="game-body">
+            <p class="status status-dev">In development</p>
+            <h3>Lost Causeway</h3>
+            <p>Our next game. It isn't released yet. Visit its homepage for news and updates.</p>
+            <a class="button" href="https://lostcauseway.com" target="_blank" rel="noopener">Visit lostcauseway.com</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:jarwaregames@gmail.com">jarwaregames@gmail.com</a></p>
+        </div>
+        <div>
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/Jarware-Games" target="_blank" rel="noopener">github.com/Jarware-Games</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Jarware Games</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
