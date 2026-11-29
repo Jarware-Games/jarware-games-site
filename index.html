@@ -12,78 +12,73 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="wordmark" href="#top" aria-label="Jarware Games home">
-        <img src="favicon.svg" alt="" width="28" height="28">
-        <span>Jarware Games</span>
-      </a>
-      <nav aria-label="Main">
-        <a href="#games">Games</a>
-        <a href="#contact">Contact</a>
-        <a href="https://github.com/Jarware-Games" target="_blank" rel="noopener">GitHub</a>
-      </nav>
-    </div>
+  <header class="wrap header">
+    <a class="wordmark" href="#top">Jarware Games</a>
+    <nav aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/Jarware-Games" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </header>
 
-  <main id="top">
+  <main id="top" class="wrap">
     <section class="hero">
-      <div class="wrap">
-        <h1>Jarware Games</h1>
-        <p class="lede">An independent game studio making small, replayable games.</p>
-      </div>
+      <p class="label">Independent game studio</p>
+      <h1>Small games, made to be replayed.</h1>
     </section>
 
-    <section id="games" class="wrap section">
-      <h2>Games</h2>
-      <div class="games">
-        <article class="game">
-          <a class="game-art" href="https://store.steampowered.com/app/1638930/GoBlaster/" target="_blank" rel="noopener">
-            <img src="https://shared.steamstatic.com/store_item_assets/steam/apps/1638930/header.jpg"
-                 alt="GoBlaster key art" width="460" height="215" loading="lazy">
-          </a>
-          <div class="game-body">
-            <p class="status status-live">Out now on Steam &middot; Free to play</p>
-            <h3>GoBlaster</h3>
-            <p>A small bullet-hell score-chaser where you can always beat your personal best.
-               Survive waves of space pirates, grab power-ups, beat the level 20 boss, and unlock new ships.</p>
-            <a class="button" href="https://store.steampowered.com/app/1638930/GoBlaster/" target="_blank" rel="noopener">View on Steam</a>
-          </div>
-        </article>
-
-        <article class="game">
-          <a class="game-art game-art-placeholder" href="https://lostcauseway.com" target="_blank" rel="noopener">
-            <span>Lost Causeway</span>
-          </a>
-          <div class="game-body">
-            <p class="status status-dev">In development</p>
-            <h3>Lost Causeway</h3>
-            <p>Our next game. It isn't released yet. Visit its homepage for news and updates.</p>
-            <a class="button" href="https://lostcauseway.com" target="_blank" rel="noopener">Visit lostcauseway.com</a>
-          </div>
-        </article>
+    <section id="games" class="section">
+      <div class="section-head">
+        <h2 class="label">Games</h2>
+        <span class="label">02</span>
       </div>
+
+      <article class="game">
+        <a class="game-art" href="https://store.steampowered.com/app/1638930/GoBlaster/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="https://shared.steamstatic.com/store_item_assets/steam/apps/1638930/header.jpg"
+               alt="" width="460" height="215" loading="lazy">
+        </a>
+        <div class="game-info">
+          <p class="label"><span class="dot dot-live"></span>Out now &middot; Steam &middot; Free</p>
+          <h3>GoBlaster</h3>
+          <p>A small bullet-hell score-chaser where you can always beat your personal best.
+             Survive waves of space pirates, grab power-ups, beat the level 20 boss, and unlock new ships.</p>
+          <a class="link" href="https://store.steampowered.com/app/1638930/GoBlaster/" target="_blank" rel="noopener">View on Steam <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+
+      <article class="game">
+        <a class="game-art game-art-empty" href="https://lostcauseway.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <span class="label">Coming soon</span>
+        </a>
+        <div class="game-info">
+          <p class="label"><span class="dot dot-dev"></span>In development</p>
+          <h3>Lost Causeway</h3>
+          <p>Our next game. It isn't released yet. Visit its homepage for news and updates.</p>
+          <a class="link" href="https://lostcauseway.com" target="_blank" rel="noopener">lostcauseway.com <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
     </section>
 
-    <section id="contact" class="wrap section">
-      <h2>Contact</h2>
-      <div class="contact">
-        <div>
-          <h3>Email</h3>
-          <p><a href="mailto:jarwaregames@gmail.com">jarwaregames@gmail.com</a></p>
-        </div>
-        <div>
-          <h3>GitHub</h3>
-          <p><a href="https://github.com/Jarware-Games" target="_blank" rel="noopener">github.com/Jarware-Games</a></p>
-        </div>
+    <section id="contact" class="section">
+      <div class="section-head">
+        <h2 class="label">Contact</h2>
       </div>
+      <dl class="contact">
+        <div>
+          <dt class="label">Email</dt>
+          <dd><a href="mailto:jarwaregames@gmail.com">jarwaregames@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt class="label">GitHub</dt>
+          <dd><a href="https://github.com/Jarware-Games" target="_blank" rel="noopener">github.com/Jarware-Games</a></dd>
+        </div>
+      </dl>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>&copy; <span id="year">2026</span> Jarware Games</p>
-    </div>
+  <footer class="wrap footer">
+    <span class="label">&copy; <span id="year">2026</span> Jarware Games</span>
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
