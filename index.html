@@ -8,12 +8,16 @@
   <meta property="og:title" content="Jarware Games">
   <meta property="og:description" content="Independent games by Jarware Games: GoBlaster on Steam and Lost Causeway, in development.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="favicon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="wrap header">
-    <a class="wordmark" href="#top">Jarware Games</a>
+    <a class="wordmark" href="#top">
+      <img class="pixel" src="assets/jar.png" alt="" width="40" height="44">
+      <span>Jarware Games</span>
+    </a>
     <nav aria-label="Main">
       <a href="#games">Games</a>
       <a href="#contact">Contact</a>
@@ -23,8 +27,11 @@
 
   <main id="top" class="wrap">
     <section class="hero">
-      <p class="label">Independent game studio</p>
-      <h1>Small games, made to be replayed.</h1>
+      <div>
+        <p class="label">Independent game studio</p>
+        <h1>Small games, made to be replayed.</h1>
+      </div>
+      <button class="jar pixel" type="button" aria-label="Replay the Jarware jar animation" title="Click to refill"></button>
     </section>
 
     <section id="games" class="section">
@@ -81,6 +88,16 @@
     <span class="label">&copy; <span id="year">2026</span> Jarware Games</span>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Click the jar to replay the fill animation.
+    var jar = document.querySelector('.jar');
+    jar.addEventListener('click', function () {
+      jar.style.animation = 'none';
+      void jar.offsetWidth; // force a reflow so the animation restarts
+      jar.style.animation = '';
+    });
+  </script>
 </body>
 </html>

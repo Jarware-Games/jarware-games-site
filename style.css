@@ -54,10 +54,16 @@ a { color: inherit; }
 }
 
 .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   font-weight: 700;
   letter-spacing: -0.01em;
   text-decoration: none;
 }
+
+/* Keep pixel art crisp when scaled */
+.pixel { image-rendering: pixelated; }
 
 nav { display: flex; gap: 28px; }
 
@@ -71,7 +77,34 @@ nav a {
 nav a:hover { color: var(--text); }
 
 /* Hero */
-.hero { padding: 96px 0 112px; }
+.hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 96px 0 112px;
+}
+
+/* Jar sprite: 30 frames of 40x44 in one strip, shown at 4x */
+.jar {
+  flex: none;
+  width: 160px;
+  height: 176px;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  background: url("assets/jar-sprite.png") 0 0 / 3000% 100% no-repeat;
+  animation: jar-fill 2.5s steps(30, jump-none) 0.4s both;
+}
+
+@keyframes jar-fill {
+  from { background-position: 0% 0; }
+  to   { background-position: 100% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jar { animation: none; background-position: 100% 0; }
+}
 
 .hero h1 {
   margin: 16px 0 0;
@@ -200,6 +233,12 @@ nav a:hover { color: var(--text); }
 
 @media (max-width: 720px) {
   .game { grid-template-columns: 1fr; gap: 24px; padding: 36px 0; }
-  .hero { padding: 56px 0 72px; }
+  .hero { flex-direction: column-reverse; align-items: flex-start; gap: 24px; padding: 48px 0 72px; }
+  .jar { width: 120px; height: 132px; }
+}
+
+@media (max-width: 480px) {
+  .header { flex-wrap: wrap; row-gap: 14px; padding-top: 20px; padding-bottom: 20px; }
+  .wrap { padding: 0 20px; }
   nav { gap: 18px; }
 }
