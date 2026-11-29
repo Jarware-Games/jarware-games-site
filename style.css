@@ -102,7 +102,6 @@ nav .icon-button:hover {
 #games { padding-top: 64px; }
 
 /* Sections */
-.section { padding-bottom: 96px; }
 
 .section-head {
   display: flex;
@@ -178,30 +177,26 @@ nav .icon-button:hover {
 
 .link:hover span { transform: translateX(4px); }
 
-/* Contact */
-.contact {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 32px;
-  margin: 32px 0 0;
-}
-
-.contact dd {
-  margin: 8px 0 0;
-  font-size: 1.25rem;
-  font-weight: 600;
-  word-break: break-word;
-}
-
-.contact dd a { text-decoration: none; }
-.contact dd a:hover { text-decoration: underline; text-underline-offset: 4px; }
-
-/* Footer */
+/* Footer (also the contact info) */
 .footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
   padding-top: 28px;
   padding-bottom: 40px;
-  border-top: 1px solid var(--line);
 }
+
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+.footer-links a {
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.footer-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 :focus-visible {
   outline: 2px solid var(--text);

@@ -4,7 +4,7 @@ The Jarware Games website, served by GitHub Pages from the root of the `main` br
 
 It is plain static HTML and CSS with no build step:
 
-- `index.html`: the page (games, contact)
+- `index.html`: the page (games list, contact links in the footer)
 - `style.css`: styles
 - `favicon.png`: site icon (the full Jarware jar, 4x scale)
 - `assets/jar.png`: header logo, one 40x44 frame of the jar
