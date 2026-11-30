@@ -178,6 +178,12 @@ nav a:hover { color: var(--text); }
 
 .link:hover span { transform: translateX(4px); }
 
+.game-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
 /* Footer: pinned to the bottom of the window, holds the contact info */
 main.wrap { padding-bottom: 96px; }
 
