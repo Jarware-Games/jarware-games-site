@@ -230,5 +230,8 @@ main.wrap { padding-bottom: 96px; }
   .header { flex-wrap: wrap; row-gap: 14px; padding-top: 20px; padding-bottom: 20px; }
   .wrap { padding: 0 20px; }
   .footer-inner { padding-top: 12px; padding-bottom: 12px; }
+  .footer-links { flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+  .footer-links .icon-button { width: 34px; height: 34px; }
+  main.wrap { padding-bottom: 120px; }
   nav { gap: 18px; }
 }
