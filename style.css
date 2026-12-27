@@ -184,6 +184,15 @@ nav a:hover { color: var(--text); }
   gap: 20px;
 }
 
+/* The stores a game is sold in, an icon button each */
+.game-buy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
 /* Footer: pinned to the bottom of the window, holds the contact info */
 main.wrap { padding-bottom: 96px; }
 
