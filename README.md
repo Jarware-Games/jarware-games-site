@@ -9,7 +9,7 @@ It is plain static HTML and CSS with no build step:
 - `style.css`: styles
 - `favicon.png`: site icon (the full Jarware jar, 4x scale)
 - `assets/jar.png`: header logo, one 40x44 frame of the jar
-- `assets/lost-causeway.png`: Lost Causeway key art (920x430, twice the size it shows at), the League ship in a fight under the logo. Drawn by `social_media/make_art.py` in the game's repository: `banner_art((920, 430), 2, (0.5, 0.135), (0.66, 0.26), (0.25, 0.7), (0.86, 0.68), hero=SOCIAL_HERO)`
+- `assets/lost-causeway.png`: Lost Causeway key art (920x430, twice the size it shows at), the League ship ramming a Firmament ship in two. It is Steam's header, drawn by `social_media/make_art.py` in the game's repository (`output/art/steam/store/header_capsule_920x430.png`): copy it again when the key art changes
 - `assets/goblaster.jpg`: GoBlaster's Steam header capsule (460x215), saved locally so the page makes no requests to Steam
 
 The jar art comes from `GoBlaster2/assets/imgs/jar_splash.png` (a 6x5 sheet at 3x scale), cut into frames and reduced to native 1x size.
